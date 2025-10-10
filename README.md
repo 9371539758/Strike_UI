@@ -19,7 +19,7 @@ A **stunning educational website** built with pure HTML & CSS for the Coder Army
 
 
 # 1. Download the code
-git clone https://github.com/yourusername/strike-website.git
+
 
 # 2. Open index.html in your browser
 # That's it! No installation needed 🎉
@@ -43,14 +43,6 @@ git clone https://github.com/yourusername/strike-website.git
 
 ### 1. **Sticky Roadmap 
 Diagram stays on the left, content scrolls on the right. Like Apple's product pages but for learning!
-
-### 2. Hand-Drawn Vibes ✏️
-SVG diagrams that look like they're sketched on a whiteboard. Clean and creative!
-
-### 3. **Zero JavaScript** 
-Everything animated with CSS only. Pure, simple, powerful.
-
-
 ## 🛠️ Built With
 
 - **HTML5** - Structure
@@ -65,8 +57,8 @@ Everything animated with CSS only. Pure, simple, powerful.
 ## 📁 Project Files
 
 ```
-strike-website/
-│
+strikes-modernUI/
+│---⬆️ images
 ├── 📄 index.html       → Main HTML
 ├── 🎨 styles.css       → All styles
 └── 📖 README.md        → You are here!
@@ -104,11 +96,9 @@ strike-website/
 
 - [x] Pure HTML & CSS only
 - [x] Fully responsive design
-- [x] Dark mode implemented
+
 - [x] Creative animations
-- [x] Unique roadmap feature
-- [x] Professional look
-- [x] Ready to deploy
+
 
 ---
 
@@ -147,24 +137,21 @@ strike-website/
 
 **[Sujit Gore]**
 
-🔗 [GitHub](https://github.com/yourusername) 
-• [Twitter](https://twitter.com/yourusername)
- • [LinkedIn](https://linkedin.com/in/yourusername)
+🔗 [GitHub](https://github.com/9371539758) 
+• [Twitter](https://twitter.com/@SujitGore129512)
+ • [LinkedIn](https://)
 
 ---
 
 ## 💖 Credits
 
-- **Inspiration:** Coder's Gyan
+- **Inspiration:** Apple,open AI
 - **Design:** Apple's aesthetic
 - **Hackathon:** Coder Army 2025
 - **Diagrams:** Excalidraw style
 
 ---
 
-## 📄 License
-
-Free to use for learning & hackathon submission!
 
 ---
 
