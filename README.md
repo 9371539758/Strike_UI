@@ -1,7 +1,7 @@
 ```markdown
-# ⚡ STRIKE
+#  STRIKE
 
-> **Where Learning Meets Innovation** - A dark-mode educational platform that makes DSA learning visual and fun!
+> **Where Learning Meets Innovation** - A dark-mode educational platform that makes DSA learning visual and fun
 
 🎯 What's This?
 
@@ -14,8 +14,8 @@ A **stunning educational website** built with pure HTML & CSS for the Coder Army
 - 💫 **Pure CSS** - Zero JavaScript magic
 
 
-
 ## 🚀 Quick Start
+
 
 
 # 1. Download the code
@@ -38,6 +38,7 @@ A **stunning educational website** built with pure HTML & CSS for the Coder Army
 ```
 
 ---
+live:🔗 [STRIKE alpha](https://strikealpha.netlify.app/) 
 
 ## 🎨 What Makes It Special?
 
@@ -64,7 +65,7 @@ strikes-modernUI/
 └── 📖 README.md        → You are here!
 ```
 
-**That's it! Only 2 files needed.** Simple, right?
+**That's it! Only 3 files needed.** Simple, right?
 
 ---
 
@@ -106,7 +107,7 @@ strikes-modernUI/
 
 ### **Netlify** (Fastest)
 1. Drag & drop folder to netlify.com
-2. Done! ⚡
+2. Done! 
 
 
 
@@ -139,13 +140,13 @@ strikes-modernUI/
 
 🔗 [GitHub](https://github.com/9371539758) 
 • [Twitter](https://twitter.com/@SujitGore129512)
- • [LinkedIn](https://)
+ • [LinkedIn](https://www.linkedin.com/in/sujit-gore-11bba6356/)
 
 ---
 
 ## 💖 Credits
 
-- **Inspiration:** Apple,open AI
+- **Inspiration:** Apple, Art
 - **Design:** Apple's aesthetic
 - **Hackathon:** Coder Army 2025
 - **Diagrams:** Excalidraw style
